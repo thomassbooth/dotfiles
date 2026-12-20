@@ -13,3 +13,50 @@
 2026-10-26T18:13:53.572171Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
 2026-10-26T18:13:53.766383Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
 2026-10-26T18:17:34.103189Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=8095
+2026-10-26T18:38:54.567248Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=11114
+2026-10-26T18:38:54.567312Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
+2026-10-26T18:38:54.742776Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-26T18:40:26.065442Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T18:40:26.814446Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T18:40:28.917972Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T18:52:21.472686Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:01:53.175340Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:01:55.077843Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:01:57.445049Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:05:11.729369Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:05:18.028967Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:26:50.453716Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:28:44.236188Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:28:46.042319Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:28:46.565795Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:28:46.748477Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:28:46.905370Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-26T19:34:22.356181Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=24801
+2026-10-26T19:34:22.356211Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
+2026-10-26T19:34:22.379664Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-26T19:34:58.294092Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-10-26T19:34:58.294271Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=24801
+2026-10-26T20:47:25.134576Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-10-26T20:47:25.134839Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=11114
+2026-10-26T20:55:02.567593Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=52667
+2026-10-26T20:55:02.567659Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
+2026-10-26T20:55:02.792869Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-26T21:02:03.077908Z  WARN herdr::raw_input: flushing lone escape after input timeout; if this follows an alt chord or focus switch it may reach the pane as plain esc bytes=[27]
+2026-10-27T14:11:54.019682Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=52667
+2026-10-27T15:58:11.821657Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=21391
+2026-10-27T15:58:11.821705Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
+2026-10-27T15:58:11.999286Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-27T16:53:56.385807Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=21391
+2026-10-27T16:54:39.918646Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=55964
+2026-10-27T16:54:39.918715Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
+2026-10-27T16:54:39.950111Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-27T16:55:45.320156Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=55964
+2026-10-27T16:56:07.433756Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=56558
+2026-10-27T16:56:07.433851Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
+2026-10-27T16:56:07.486599Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-27T20:37:36.029417Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=22697
+2026-10-27T20:37:36.029494Z  INFO herdr::client: connecting to server path=/Users/thomasbooth/.config/herdr/herdr-client.sock
+2026-10-27T20:37:36.260553Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-10-27T20:38:10.946637Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=56558
+2026-10-27T20:38:16.228881Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-10-27T20:38:16.229228Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=22697

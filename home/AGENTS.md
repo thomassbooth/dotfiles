@@ -11,3 +11,13 @@
   If something clearly looks off, even if it is not directly related to what you are doing, try to get it fixed along the way.
 - Apply that same high standard to engineering excellence: lint, test failures, and test flakiness.
   If you see one, even if it is not caused by what you are working on right now, still get it fixed.
+
+## Git branches
+
+- Before the first edit of each new task, run `git fetch --prune` and check the
+  branch's PR. If it is merged or the task is unrelated, start a new branch from
+  the latest `origin/main`.
+- Never switch branches under uncommitted changes you did not make (ask me) or
+  another active session (use a git worktree).
+- Delete a merged branch locally only if its tip matches the PR's `headRefOid`.
+  Never delete `main` or an unmerged branch.

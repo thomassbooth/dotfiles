@@ -19,5 +19,7 @@
   the latest `origin/main`.
 - Never switch branches under uncommitted changes you did not make (ask me) or
   another active session (use a git worktree).
-- Delete a merged branch locally only if its tip matches the PR's `headRefOid`.
-  Never delete `main` or an unmerged branch.
+- At the start of each task and after a PR merges, delete merged branches (local
+  and remote) and their worktrees without asking. Merged means the tip is in
+  `origin/main` or matches a merged PR's `headRefOid`. Never delete `main`,
+  uncommitted changes, or anything another active session is using.
